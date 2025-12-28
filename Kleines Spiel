@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Kleine Momente</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    text-align: center;
+    margin-top: 50px;
+  }
+  #game {
+    font-size: 40px;
+    cursor: pointer;
+    margin: 30px;
+  }
+  #message {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #333;
+  }
+</style>
+</head>
+<body>
+
+<h2>Kleine Momente</h2>
+<p>Klick auf das Herz</p>
+
+<div id="game">💗</div>
+<div id="message"></div>
+
+<script>
+const messages = [
+  "Du bist wertvoll",
+  "Du darfst dir Zeit nehmen",
+  "Respekt heißt auch Abstand",
+  "Ich wünsche dir Ruhe",
+  "Das ist kein Druck"
+]
+
+let index = 0
+
+document.getElementById("game").onclick = () => {
+  if (index < messages.length) {
+    document.getElementById("message").innerText = messages[index]
+    index++
+  } else {
+    document.getElementById("message").innerText =
+      "Danke dass du das gespielt hast"
+  }
+}
+</script>
+
+</body>
+</html>
